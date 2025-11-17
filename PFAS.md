@@ -73,14 +73,12 @@ Since PFAS are a very large family of man-made chemicals, and kept evolving and 
 ## PFAS Untargeted Workflow
 
 **Overview**
-
-![](C:\Users\pppus\AppData\Roaming\marktext\images\2025-11-16-17-52-31-Untitled%20diagram-2025-11-17-015204.png)
+<img width="2101" height="4852" alt="Untitled diagram-2025-11-17-015204" src="https://github.com/user-attachments/assets/a221532f-3086-469e-952e-084003fab656" />
 
 Convert RAW→mzML (msconvert), extract/align features and link MS/MS with MZmine (DDA) or MS-DIAL (DIA) and apply blanks/QC. Pre-filter PFAS via CF₂-KMD, homolog series, diagnostics (MZmine/MS-DIAL) or PFΔScreen, then send suspects to (optional) GNPS, run SIRIUS/MetFrag/CFM-ID and (optional) DeePFAS. FluoroMatch Modular consolidates DB/KMD/homologs/diagnostics/in-silico into A–E grades, outputs the evidence matrix/final list, and triggers re-acquisition if needed.
 
 **Complete**
-
-<img title="" src="file:///C:/Users/pppus/AppData/Roaming/marktext/images/2025-11-16-17-51-08-Untitled%20diagram-2025-11-17-015033.png" alt="" width="739">
+<img width="2644" height="5662" alt="Untitled diagram-2025-11-17-015033" src="https://github.com/user-attachments/assets/4df2afbc-886b-4865-920f-3c875be46fa3" />
 
 ### MZmine CLI
 
@@ -92,7 +90,7 @@ login (GUI)
 .\mzmine.exe login
 ```
 
-![](C:\Users\pppus\AppData\Roaming\marktext\images\2025-11-15-12-20-00-image.png)
+**![](C:\Users\pppus\AppData\Roaming\marktext\images\2025-11-15-12-20-00-image.png)**
 
 login (console)
 
@@ -102,7 +100,7 @@ login (console)
 
 open web-login
 
-![](C:\Users\pppus\AppData\Roaming\marktext\images\2025-11-15-12-25-34-image.png)
+**![](C:\Users\pppus\AppData\Roaming\marktext\images\2025-11-15-12-25-34-image.png)**
 
 This will generate a .mzuser file in the system users directory (.mzmine/users/)
 
@@ -252,3 +250,4 @@ bash ./test_deepfas.sh
 Here we use Modular because the workflow has already use MZmine / MS-DIAL for peak detection, alignment, and blank filter, and exported a feature table and MGF. In this scenario, FluoroMatch can using the feature table and MS/MS as input, for PFAS specific annotation and grading.
 
 ### 
+
